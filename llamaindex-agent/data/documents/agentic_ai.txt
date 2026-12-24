@@ -1,0 +1,17 @@
+Agentic Artificial Intelligence
+
+Agentic AI refers to AI systems capable of pursuing goals
+through autonomous decision-making and multi-step actions.
+
+An AI agent can observe its environment, reason about
+available information, select tools and execute actions.
+
+Agents commonly use tools such as search engines, APIs,
+calculators and databases to complete tasks.
+
+Unlike a basic question-answering system, an agent can
+decide which actions are necessary to achieve a goal.
+
+Agentic RAG combines retrieval augmented generation with
+agent capabilities. The agent can decide when and how to
+retrieve information from external knowledge sources.
